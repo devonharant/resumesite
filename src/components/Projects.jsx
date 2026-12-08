@@ -17,7 +17,7 @@ export default function Projects() {
       name: "Personal Project - Minecraft Server Launcher",
       description:
         "I love Minecraft and got tired of using my old methods to run my servers. So, using Electron, Vite, and React, I built a desktop app that allows you to launch and manage a Minecraft server/servers effortlessly.",
-      link: "https://github.com/devonharant/resumesite/releases/download/v1.0.0/minecraft-server-launcher.exe",
+      link: "https://github.com/devonharant/resumesite/releases/download/v1.5.0/minecraft-server-launcher-1.5.0.exe",
       linkLabel: "Download Windows Installer (.exe), I PROMISE this is safe to download and run",
     },
     {
